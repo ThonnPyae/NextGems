@@ -1,0 +1,429 @@
+.navbar {
+position: sticky;
+top: 0;
+z-index: 1020;
+}
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+*{
+    font-family: 'Quicksand', sans-serif;
+}
+
+.heading {
+    text-align: center;
+    font-family:'Quicksand';
+}
+
+.icon-box {
+    font-size: 20px;
+}
+.content-col {
+    padding: 80px !important;
+    background-color: #ffffff !important;
+}
+
+.impact-section {
+    min-height: 100vh;
+    background-color: white;
+    color: #0d0f12;
+    display: flex;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    margin-top: 0;
+    width: 100%;
+    padding: 0;
+}
+
+.image-col {
+    height: 100vh;
+    background: linear-gradient(to right, rgba(13, 15, 18, 0) 0%, #ffffff 100%), 
+    url(/media/salah-ait-mokhtar-geeR2XMZSSk-unsplash.jpg);
+    background-size: cover;
+ 
+}
+
+.content-col {
+    padding: 80px;
+    background-color: white;
+    min-height: 100vh;
+}
+
+.topic-label {
+    color: #0d0f12;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    display: block;
+    opacity: 0.7;
+}
+
+
+.impact-quote {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: rgba(0, 0, 0, 0.8);
+    border-left: 3px solid #0d0f12;
+    padding-left: 25px;
+    margin-bottom: 45px;
+}
+
+.cta-button {
+    background-color: #0d0f12;
+    color: #8fda60;
+    padding: 20px 45px;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: 2px solid #0d0f12;
+}
+
+.cta-button:hover {
+    background-color: transparent;
+    color: #0d0f12;
+    transform: scale(1.05);
+}
+
+@media (max-width: 991px) {
+    .image-col { 
+        height: 50vh;
+        background: linear-gradient(to bottom, rgba(13, 15, 18, 0) 0%, #8fda60 100%), 
+        url(/media/salah-ait-mokhtar-geeR2XMZSSk-unsplash.jpg);
+    }
+
+    .content-col {
+        padding: 40px 20px;
+    }
+}
+
+.org-section {
+    color: #ffffff;
+    padding: 100px 20px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.org-title {
+    color: #8fda60;
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+}
+
+.accent-line {
+    width: 80px;
+    height: 6px;
+    background-color: #ff3b00;
+    margin: 0 auto 50px auto;
+    border-radius: 10px;
+}
+
+.org-description {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgb(0, 0, 0);
+    font-weight: 300;
+}
+
+.org-cta {
+    display: block;
+    margin-top: 40px;
+    color: #ff3b00;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .org-title {
+        font-size: 2.2rem;
+    }
+
+    .org-description {
+        font-size: 1rem;
+    }
+}
+
+.card-container {
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    font-family: 'Inter', sans-serif;
+}
+
+.org-card {
+    background-color: #333333;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 15px 100px 100px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(143, 218, 96, 0.1);
+}
+
+.org-card:hover {
+    transform: translateX(10px);
+    background-color: #3d3d3d;
+    border-color: #8fda60;
+}
+
+.org-info {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.org-name {
+    color: #8fda60;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+}
+
+.org-task {
+    color: #cccccc;
+    font-size: 0.9rem;
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+}
+
+.org-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: lowercase;
+    opacity: 0.6;
+}
+
+.org-link:hover {
+    color: #8fda60;
+    opacity: 1;
+}
+
+.org-logo-circle {
+    width: 110px;
+    height: 110px;
+    background-color: #e0f2f1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid #333333;
+    flex-shrink: 0;
+   
+}
+
+.org-logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.volunteer-header {
+    background-color: #EEE8AA;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.volunteer-header h2 {
+    color: #0d0f12;
+    font-size: 3rem;
+    font-weight: 900;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.volunteer-grid {
+    background-color: #fafcfe;
+    padding: 100px 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.cards-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.v-card {
+    background-color: #1a1d21;
+    width: 350px;
+    padding: 0 0 30px 0;
+    position: relative;
+    margin-top: 80px;
+    border-radius: 10px;
+    border: 1px solid rgba(143, 218, 96, 0.2);
+}
+
+.v-image-circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 8px solid #8fda60;
+    overflow: hidden;
+    position: absolute;
+    top: -90px;
+    left: 20px;
+    background-color: #333;
+}
+
+.v-image-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.v-content {
+    padding: 110px 25px 0 25px;
+}
+
+.v-content h3 {
+    color: #8fda60;
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.v-content p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .volunteer-header h2 {
+        font-size: 2rem;
+    }
+
+    .v-card {
+        margin-top: 100px;
+        width: 100%;
+    }
+}
+
+.cta-cinematic-wrap {
+    background-color: #0d0f12;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+.cta-footer-section {
+    min-height: 90vh;
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+    background: linear-gradient(rgba(13, 15, 18, 0.7), rgba(13, 15, 18, 0.9)), 
+    url(/media/yangoncity.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    font-family: 'Inter', sans-serif;
+    color: #ffffff;
+    position: relative;
+}
+
+.cta-content {
+    max-width: 650px;
+  
+}
+
+.cta-since {
+    color: #8fda60;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 0.75rem;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.cta-heading {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+}
+
+.cta-text {
+    font-size: 1.2rem;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.85);
+    border-left: 3px solid #8fda60;
+    padding-left: 35px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+  
+}
+
+.impact-section {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #8fda60;
+}
+
+.image-col,
+.content-col {
+    min-height: 100vh;
+}
+
+.content-col {
+    background-color: #8fda60;
+    padding: 80px;
+}
+
+.row {
+    margin: 0 !important;
+}
+
+.scroll-btn-wrap {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+}
+
+.scroll-top-btn {
+    width: 50px;
+    height: 50px;
+    background: #0d0f12;
+    color: #8fda60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+    background: #8fda60;
+    color: #0d0f12;
+}

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGems-Article</title>
+    <!-- Bootstrap CDN CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap CDN Icon Link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- AOS CDN CSS Link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Link with google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Web Favicon -->
+    <link rel="icon" type="image/x-icon" href="/media/nextgem-logo.png">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/style2.css">
+</head>
+<body>
+    <!-- Nav start -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/index.html"><img src="/media/nextgem-logo.png" alt="logo" width="45px" height="45px"></a>
+            <button 
+                class="navbar-toggler" type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#mainNavbar" 
+                aria-controls="mainNavbar" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="/index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Explore
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+                            <li><a class="dropdown-item" href="issue.html">The Issue</a></li>
+                            <li><a class="dropdown-item" href="what_we_offer.html">What we offer</a></li>
+                            <li><a class="dropdown-item" href="benefits.html">Benefits of Minimalism</a></li>
+                            <li><a class="dropdown-item" href="solutions.html">Solutions</a></li>
+                            <li><a class="dropdown-item" href="digital_minimalism.html">Digital Minimalism</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="articles.html">Articles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutus.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="donate.html">Donate</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <button class="btn btn-custom" type="button"><a href="#login_id" data-bs-toggle="modal" class="nav-link">Login</a></button>
+                    <button class="btn btn-custom" type="button"><a href="#register_id" data-bs-toggle="modal" class="nav-link">Sign Up</a></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav end -->
+     
+    <!-- login modal -->
+    <div class="modal" id="login_id">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Login Form</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- add login form -->
+                    <form action="" class="bg-light p-3">
+                        <h2 class="header">Welcome Back</h2><hr>
+                        <h4 class="sub-header">Please enter your details</h4>
+                        
+                        <!-- form input group -->
+                        <div>
+                        <input class="form-control username" type="username" name="username" id="username" placeholder="Username">
+                        </div>
+                        <div class="my-2">
+                            <input class="form-control pw" type="password" name="password" id="psw" placeholder="Password">
+                        </div>
+                        <a href="" class="pw2">Forgot password?</a>
+                        <input type="radio" name="remember" id="rmb" class="form-check-input rmb ms-2">
+                        <label for="rmb" class="form-check-label">Remember Me</label>
+                        <div class="d-flex justify-content-end">
+                            <button type="submit" class="btn btn-success">Login</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <a href="#register_id" data-bs-toggle="modal">Go to register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- register modal -->
+    <div class="modal" id="register_id">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Register Form</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- add register form -->
+                     <form action="" class="bg-light p-3">
+                <h3 class="header">Enter your information</h3><hr>
+                <div class="row my-4 name">
+                    <div class="col-md-6 my-1">
+                        <input class="form-control" type="text" name="fname" id="fname" placeholder="First Name">
+                    </div>
+                    <div class="col-md-6">
+                        <input class="form-control" type="text" name="lname" id="lname" placeholder="Last Name">
+                    </div>
+                </div>
+                <!-- form input group -->
+                <div>
+                <input class="form-control email" type="email" name="email" id="email" placeholder="Email">
+                </div>
+                <div class="my-2">
+                    <input class="form-control pw" type="password" name="password" id="psw" placeholder="Password">
+                </div>
+                <!-- dropdown list -->
+                 <div class="row my-3 date">
+                    <label for="" class="form-label">Date of Birth:</label>
+                    <div class="col-md-4">
+                        <select name="day" id="day" class="form-select">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                            <option value="">9</option>
+                            <option value="">10</option>
+                            <option value="">11</option>
+                            <option value="">12</option>
+                            <option value="">13</option>
+                            <option value="">14</option>
+                            <option value="">15</option>
+                            <option value="">16</option>
+                            <option value="">17</option>
+                            <option value="">18</option>
+                            <option value="">19</option>
+                            <option value="">20</option>
+                            <option value="">21</option>
+                            <option value="">22</option>
+                            <option value="">23</option>
+                            <option value="">24</option>
+                            <option value="">25</option>
+                            <option value="">26</option>
+                            <option value="">27</option>
+                            <option value="">28</option>
+                            <option value="">29</option>
+                            <option value="">30</option>
+                            <option value="">31</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <select name="Month" id="Month" class="form-select">
+                            <option value="">Jan</option>
+                            <option value="">Feb</option>
+                            <option value="">Mar</option>
+                            <option value="">April</option>
+                            <option value="">May</option>
+                            <option value="">June</option>
+                            <option value="">July</option>
+                            <option value="">Aug</option>
+                            <option value="">Sep</option>
+                            <option value="">Oct</option>
+                            <option value="">Nov</option>
+                            <option value="">Dec</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <select name="year" id="year" class="form-select">
+                            <option value="2020">2020</option>
+                            <option value="2019">2019</option>
+                            <option value="2018">2018</option>
+                            <option value="2017">2017</option>
+                            <option value="2016">2016</option>
+                            <option value="2015">2015</option>
+                            <option value="2014">2014</option>
+                            <option value="2013">2013</option>
+                            <option value="2012">2012</option>
+                            <option value="2011">2011</option>
+                            <option value="2010">2010</option>
+                            <option value="2009">2009</option>
+                            <option value="2008">2008</option>
+                            <option value="2007">2007</option>
+                            <option value="2006">2006</option>
+                            <option value="2005">2005</option>
+                            <option value="2004">2004</option>
+                            <option value="2003">2003</option>
+                            <option value="2002">2002</option>
+                            <option value="2001">2001</option>
+                            <option value="2000">2000</option>
+                            <option value="1999">1999</option>
+                            <option value="1998">1998</option>
+                            <option value="1997">1997</option>
+                            <option value="1996">1996</option>
+                            <option value="1995">1995</option>
+                            <option value="1994">1994</option>
+                            <option value="1993">1993</option>
+                            <option value="1992">1992</option>
+                            <option value="1991">1991</option>
+                            <option value="1990">1990</option>
+                            <option value="1989">1989</option>
+                            <option value="1988">1988</option>
+                            <option value="1987">1987</option>
+                            <option value="1986">1986</option>
+                            <option value="1985">1985</option>
+                            <option value="1984">1984</option>
+                            <option value="1983">1983</option>
+                            <option value="1982">1982</option>
+                            <option value="1981">1981</option>
+                            <option value="1980">1980</option>
+                            <option value="1979">1979</option>
+                            <option value="1978">1978</option>
+                            <option value="1977">1977</option>
+                            <option value="1976">1976</option>
+                            <option value="1975">1975</option>
+                            <option value="1974">1974</option>
+                            <option value="1973">1973</option>
+                            <option value="1972">1972</option>
+                            <option value="1971">1971</option>
+                            <option value="1970">1970</option>
+                        </select>
+                    </div>
+                 </div>
+                 <!-- radio buttons -->
+                <div class="row">
+                    <label for="">Gender:</label>
+                    <div class="col-md-4 gender">
+                        <div class="form-check">
+                            <input type="radio" name="gender" id="male" class="form-check-input">
+                            <label for="male" class="form-check-label">Male</label>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-check">
+                        <input type="radio" name="gender" id="female" class="form-check-input">
+                            <label for="female" class="form-check-label">Female</label>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-check">
+                        <input type="radio" name="gender" id="other" class="form-check-input">
+                            <label for="other" class="form-check-label">Other</label>
+                        </div>
+                    </div>
+                </div>
+                <!-- form switch -->
+                <div class="form-check form-switch my-3 switch">
+                    <input type="checkbox" name="copyright" id="switch" class="form-check-input">
+                    <label for="" class="form-check-label">I agree to the privacy policy.</label>
+                </div>
+                <!-- text area -->
+                 <div class="text">
+                    <label for="des" class="form-labal">Tell us about yourself, your passion or your job.</label>
+                    <textarea name="description" id="des" class="form-control" rows="5"></textarea>
+                 </div>
+                 <div class="button my-3">
+                    <button type="submit" class="btn btn-success">Sign Up</button>
+                 </div>
+                 
+            </form> 
+                </div>
+                <div class="modal-footer">
+                    <a href="#login_id" data-bs-toggle="modal">Go to Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5 bg-light rounded-3">
+        <h2 class="text-center text-success mt-5">Privacy Policy</h2>
+        <p class="text-center">Welcome to NextGems. Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our website.</p>
+        <br>
+        <div class="container privacy-content">
+            <h3>1. Information We Collect</h3>
+            <p>We may collect certain information when you visit or interact with our website, including:</p>
+            <ul>
+                <li>Your name and email address (if you contact us)</li>
+                <li>Browser and device information</li>
+                <li>Pages visited on the website</li>
+                <li>Cookies and usage data</li>
+            </ul>
+            <h3>2. How We Use Your Information</h3>
+            <p>The information collected may be used to:</p>
+            <ul>
+                <li>Improve our website and user experience</li>
+                <li>Respond to messages or inquiries</li>
+                <li>Monitor website performance</li>
+                <li>Provide updates or important information</li>
+            </ul>
+            <p>We do not sell or trade your personal information to third parties.</p>
+            <h3>3. Cookies</h3>
+            <p>Our website may use cookies to improve functionality and analyze website traffic. Cookies help us understand how visitors use the website.</p>
+            <p>You can disable cookies through your browser settings if you prefer.</p>
+            <h3>4. Third-Party Services</h3>
+            <p>Some parts of the website may include links or services from third-party websites. We are not responsible for the privacy practices of those websites. Please review their privacy policies separately.</p>
+            <h3>5. Data Protection</h3>
+            <p>We take reasonable measures to protect your information from unauthorized access, misuse, or disclosure.</p>
+            <p>However, no method of internet transmission is completely secure.</p>
+            <h3>6.Changes to This Privacy Policy</h3>
+            <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with updated information.</p>
+            <h3>7. Contact Us</h3>
+            <p>If you have any questions about this Privacy Policy, feel free to contact us: julietin2003@gmail.com</p>
+        </div>
+    </div>
+
+    <!-- Footer section -->
+    <footer class="footer-green">
+        <div class="container">
+            <div class="row gy-4">
+                <!-- Brand -->
+                <div class="col-lg-4 mb-5">
+                    <div class="footer-logo mb-3">Next<br>Gems</div>
+                    <p class="fw-bold text-light mb-4">Inspiring Yangon residents to live a minimalist lifestyle for waste reduction and a smarter, more sustainable and healthy urban environment.</p>
+                    <div class="d-flex gap-2 socials">
+                        <a href="#" class="social-box"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-box"><i class="bi bi-telegram"></i></a>
+                        <a href="https://www.youtube.com/@nextgems-tds" target="_blank" rel="noopener noreferrer" class="social-box"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-2 mb-5 col-md-12">
+                    <span class="footer-header">Quick Links</span>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="issue.html">The Issue</a></li>
+                        <li><a href="benefits.html">Benefits of Minimalism</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="digital_minimalism.html">Digital Minimalism</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                    </ul>
+                </div>
+
+                <!-- About -->
+                <div class="col-lg-2 mb-5 col-md-12">
+                    <span class="footer-header">About</span>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="aboutus.html">About us</a></li>
+                        <li><a href="privacypolicy.html">Privacy policy</a></li>
+                        <li><a href="references.pdf">References</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get in touch -->
+                <div class="col-lg-4 mb-5 col-md-12">
+                    <span class="footer-header">Get in Touch</span>
+                    <ul class="list-unstyled footer-nav fw-bold">
+                        <li><i class="bi bi-geo-alt-fill me-2 contact-icon"></i>530 Myittar Road, Ward 11, South Okallapa, Yangon, Myanmar</li>
+                        <li><i class="bi bi-telephone-fill me-2 contact-icon"></i>(+95) 123456789</li>
+                        <li><i class="bi bi-envelope-fill me-2 contact-icon"></i>contact@nextgems.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="row copyright-bar text-center d-flex justify-content-center">
+                <div class="col-md-6">© 2026 NextGems. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap CDN JS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- AOS CDN JS Link -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- AOS Start  -->
+    <script>AOS.init();</script>
+</body>
+</html>

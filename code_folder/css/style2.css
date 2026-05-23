@@ -1,0 +1,24 @@
+/* articles */
+body{
+   /* Background and page base */
+
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: var(--white);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url("/media/articles-bg.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* will be overridden on small screens */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+    padding: 0;
+}
+.article-ul li{
+  font-size: 20px;
+}

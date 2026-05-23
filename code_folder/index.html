@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGems | Home</title>
+    
+    <!-- Bootstrap CDN CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap CDN Icon Link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- external CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- AOS CDN CSS Link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Link with google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Web Favicon -->
+    <link rel="icon" type="image/x-icon" href="media/nextgem-logo.png">
+</head>
+<body>
+    <!-- nav start -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img src="media/nextgem-logo.png" alt="logo" width="45px" height="45px"></a>
+            <button
+                class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Explore
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+                    <li><a class="dropdown-item" href="pages/issue.html">Issue</a></li>
+                    <li><a class="dropdown-item" href="pages/benefits.html">Benefits of minimalism</a></li>
+                    <li><a class="dropdown-item" href="pages/solutions.html">Solutions</a></li>
+                </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/articles.html">Articles</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/aboutus.html">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/donate.html">Donate</a>
+                </li>
+            </ul>
+            <div class="d-flex">
+                <button class="btn btn-custom" type="button"><a href="#login_id" data-bs-toggle="modal" class="nav-link">Login</a></button>
+                <button class="btn btn-custom" type="button"><a href="#register_id" data-bs-toggle="modal" class="nav-link">Sign Up</a></button>
+                
+            </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav end -->
+     
+    <!-- Hero section -->
+    <section class="clean-epic-hero">
+        <div class="hero-content">
+            <span class="subtitle-accent">The art of living with</span>
+            <h1 class="main-headline">
+                MINIMALIST <br> 
+                <span class="text-green">CONSUMPTION</span>
+            </h1>
+            
+            <p class="hero-description">
+                Raising awareness about reducing waste pollution through a minimalist lifestyle
+            </p>
+
+            <div class="scroll-line"></div>
+        </div>
+
+        <div class="bottom-status-bar">
+            <div><i class="bi bi-broadcast text-green me-2"></i> Live Project: Myanmar</div>
+            <div><i class="bi bi-chevron-down"></i> Scroll</div>
+        </div>
+    </section>
+
+    <!-- what we offer section -->
+    <section class="what-we-offer pt-5">
+        <h2 class="heading">What we offer</h2>
+        <h2 class="underline"></h2>
+        <div class="container mt-3">
+            <div class="row g-4 justify-content-center">
+                <!-- Card 1 -->
+                <div class="col-sm-6 col-lg-4 mb-2 d-flex">
+                    <div class="offer-card d-flex flex-column w-100 h-100 p-4 rounded shadow-sm text-center">
+                        <div class="wwo-icon-box d-flex justify-content-center align-items-center mb-3">
+                            <i class="bi bi-file-earmark-richtext icon-offer"></i>
+                        </div>
+                        <h5 class="heading">Learn, apply, and improve</h5>
+                        <p class="heading">We provide step-by-step help to make smarter, sustainable choices for our city.</p>
+                        <br>
+                        <a href="pages/solutions.html"><button type="button" class="heading-btn mt-auto">Learn more</button></a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-sm-6 col-lg-4 mb-2 d-flex">
+                    <div class="offer-card d-flex flex-column w-100 h-100 p-4 rounded shadow-sm text-center">
+                        <div class="wwo-icon-box d-flex justify-content-center align-items-center mb-3">
+                            <i class="bi bi-tree icon-offer"></i>
+                        </div>
+                        <h5 class="heading">Fun and interactive quiz</h5>
+                        <p class="heading">Answer a short quiz and test your knowledge</p>
+                        <br><br>
+                        <a href="pages/quiz.html"><button type="button" class="heading-btn">Learn more</button></a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-sm-6 col-lg-4 mb-2 d-flex">
+                    <div class="offer-card d-flex flex-column w-100 h-100 p-4 rounded shadow-sm text-center">
+                        <div class="wwo-icon-box d-flex justify-content-center align-items-center mb-3">
+                            <i class="bi bi-bar-chart icon-offer"></i>
+                        </div>
+                        <h5 class="heading">Small changes, big difference</h5>
+                        <p class="heading">Simple tips to cut down everyday product waste.</p>
+                        <br><br>
+                        <a href="pages/solutions.html"><button type="button" class="heading-btn">Learn more</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>    
+
+    <!-- login modal -->
+    <div class="modal" id="login_id">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Login Form</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- add login form -->
+                    <form action="" class="bg-light p-3">
+                        <h2 class="header">Welcome Back</h2><hr>
+                        <h4 class="sub-header">Please enter your details</h4>
+                        
+                        <!-- form input group -->
+                        <div>
+                        <input class="form-control username" type="username" name="username" id="username" placeholder="Username">
+                        </div>
+                        <div class="my-2">
+                            <input class="form-control pw" type="password" name="password" id="psw" placeholder="Password">
+                        </div>
+                        <a href="" class="pw2">Forgot password?</a>
+                        <input type="radio" name="remember" id="rmb" class="form-check-input rmb ms-2">
+                        <label for="rmb" class="form-check-label">Remember Me</label>
+                        <div class="d-flex justify-content-end">
+                            <button type="submit" class="btn btn-success">Login</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <a href="#register_id" data-bs-toggle="modal">Go to register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- register modal -->
+    <div class="modal" id="register_id">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Register Form</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- add register form -->
+                     <form action="" class="bg-light p-3">
+                <h3 class="header">Enter your information</h3><hr>
+                <div class="row my-4 name">
+                    <div class="col-md-6 my-1">
+                        <input class="form-control" type="text" name="fname" id="fname" placeholder="First Name">
+                    </div>
+                    <div class="col-md-6">
+                        <input class="form-control" type="text" name="lname" id="lname" placeholder="Last Name">
+                    </div>
+                </div>
+                <!-- form input group -->
+                <div>
+                <input class="form-control email" type="email" name="email" id="email" placeholder="Email">
+                </div>
+                <div class="my-2">
+                    <input class="form-control pw" type="password" name="password" id="psw" placeholder="Password">
+                </div>
+                <!-- dropdown list -->
+                 <div class="row my-3 date">
+                    <label for="" class="form-label">Date of Birth:</label>
+                    <div class="col-md-4">
+                        <select name="day" id="day" class="form-select">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                            <option value="">9</option>
+                            <option value="">10</option>
+                            <option value="">11</option>
+                            <option value="">12</option>
+                            <option value="">13</option>
+                            <option value="">14</option>
+                            <option value="">15</option>
+                            <option value="">16</option>
+                            <option value="">17</option>
+                            <option value="">18</option>
+                            <option value="">19</option>
+                            <option value="">20</option>
+                            <option value="">21</option>
+                            <option value="">22</option>
+                            <option value="">23</option>
+                            <option value="">24</option>
+                            <option value="">25</option>
+                            <option value="">26</option>
+                            <option value="">27</option>
+                            <option value="">28</option>
+                            <option value="">29</option>
+                            <option value="">30</option>
+                            <option value="">31</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <select name="Month" id="Month" class="form-select">
+                            <option value="">Jan</option>
+                            <option value="">Feb</option>
+                            <option value="">Mar</option>
+                            <option value="">April</option>
+                            <option value="">May</option>
+                            <option value="">June</option>
+                            <option value="">July</option>
+                            <option value="">Aug</option>
+                            <option value="">Sep</option>
+                            <option value="">Oct</option>
+                            <option value="">Nov</option>
+                            <option value="">Dec</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <select name="year" id="year" class="form-select">
+                            <option value="2020">2020</option>
+                            <option value="2019">2019</option>
+                            <option value="2018">2018</option>
+                            <option value="2017">2017</option>
+                            <option value="2016">2016</option>
+                            <option value="2015">2015</option>
+                            <option value="2014">2014</option>
+                            <option value="2013">2013</option>
+                            <option value="2012">2012</option>
+                            <option value="2011">2011</option>
+                            <option value="2010">2010</option>
+                            <option value="2009">2009</option>
+                            <option value="2008">2008</option>
+                            <option value="2007">2007</option>
+                            <option value="2006">2006</option>
+                            <option value="2005">2005</option>
+                            <option value="2004">2004</option>
+                            <option value="2003">2003</option>
+                            <option value="2002">2002</option>
+                            <option value="2001">2001</option>
+                            <option value="2000">2000</option>
+                            <option value="1999">1999</option>
+                            <option value="1998">1998</option>
+                            <option value="1997">1997</option>
+                            <option value="1996">1996</option>
+                            <option value="1995">1995</option>
+                            <option value="1994">1994</option>
+                            <option value="1993">1993</option>
+                            <option value="1992">1992</option>
+                            <option value="1991">1991</option>
+                            <option value="1990">1990</option>
+                            <option value="1989">1989</option>
+                            <option value="1988">1988</option>
+                            <option value="1987">1987</option>
+                            <option value="1986">1986</option>
+                            <option value="1985">1985</option>
+                            <option value="1984">1984</option>
+                            <option value="1983">1983</option>
+                            <option value="1982">1982</option>
+                            <option value="1981">1981</option>
+                            <option value="1980">1980</option>
+                            <option value="1979">1979</option>
+                            <option value="1978">1978</option>
+                            <option value="1977">1977</option>
+                            <option value="1976">1976</option>
+                            <option value="1975">1975</option>
+                            <option value="1974">1974</option>
+                            <option value="1973">1973</option>
+                            <option value="1972">1972</option>
+                            <option value="1971">1971</option>
+                            <option value="1970">1970</option>
+                        </select>
+                    </div>
+                 </div>
+                 <!-- radio buttons -->
+                <div class="row">
+                    <label for="">Gender:</label>
+                    <div class="col-md-4 gender">
+                        <div class="form-check">
+                            <input type="radio" name="gender" id="male" class="form-check-input">
+                            <label for="male" class="form-check-label">Male</label>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-check">
+                        <input type="radio" name="gender" id="female" class="form-check-input">
+                            <label for="female" class="form-check-label">Female</label>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-check">
+                        <input type="radio" name="gender" id="other" class="form-check-input">
+                            <label for="other" class="form-check-label">Other</label>
+                        </div>
+                    </div>
+                </div>
+                <!-- form switch -->
+                <div class="form-check form-switch my-3 switch">
+                    <input type="checkbox" name="copyright" id="switch" class="form-check-input">
+                    <label for="" class="form-check-label">I agree to the privacy policy.</label>
+                </div>
+                <!-- text area -->
+                 <div class="text">
+                    <label for="des" class="form-labal">Tell us about yourself, your passion or your job.</label>
+                    <textarea name="description" id="des" class="form-control" rows="5"></textarea>
+                 </div>
+                 <div class="button my-3">
+                    <button type="submit" class="btn btn-success">Sign Up</button>
+                 </div>
+                 
+            </form> 
+                </div>
+                <div class="modal-footer">
+                    <a href="#login_id" data-bs-toggle="modal">Go to Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Issues Section -->
+    <section class="sec-issue mt-5" data-aos="fade-up">
+        <div class="d-flex justify-content-center mb-2"><img src="media/sad-earth.png" alt="NextGems-Logo" width="60px" height="60px"></div>
+        <h2 class="text-center">The Issues</h2>
+        <div class="underline"></div>
+        <div class="container">
+            <div class="container">
+                <div class="row align-items-center p-3 issues justify-content-between" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+                    <div class="col-lg-4 col-md-6 p-2 mb-2 text-center issue-box" data-aos="flip-left" data-aos-duration="2000">
+                        <div class="d-flex align-items-center justify-content-center"><i class="bi bi-1-circle-fill issue-icon me-2"></i></div>
+                        <p>Overconsumption</p>
+                    </div>
+                    <div class="col-lg-4 col-md-6 p-2 mb-2 text-center issue-box" data-aos="flip-left" data-aos-duration="2000">
+                        <div class="d-flex align-items-center justify-content-center"><i class="bi bi-2-circle-fill issue-icon me-2"></i></div>
+                        <p>Environmental challenges</p>
+                    </div>
+                    <div class="col-lg-4 col-md-6 p-2 mb-2 text-center issue-box" data-aos="flip-left" data-aos-duration="2000">
+                        <div class="d-flex align-items-center justify-content-center"><i class="bi bi-3-circle-fill issue-icon me-2"></i></div>
+                        <p>Waste Pollution</p>
+                    </div>
+                </div>
+                <p class="text-dark text-center">The issue is that the local community continues to prioritize high-consumption habits. Overconsumption is when people use or buy more things than they actually need. This causes environmental problems and creates a lot of waste pollution. Too much plastic, food waste, and unnecessary products can pollute the land, water, and air. It also harms the ecosystem, depletes natural resources, and contributes to climate change. To help solve these problems, people can reduce waste, recycle, reuse items, and make more sustainable choices in their daily lives.</p>
+                <!-- link to issues, causes and consequences page -->
+                <div class="text-center mt-4">
+                    <a href="pages/issue.html" class="px-3 py-3 text-center explore-more-btn">Explore More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slogan Section -->
+    <section class="slogan-sec" data-aos="fade-right" data-aos-duration="2000">
+        <div class="container">
+            <div class="text-center">
+                <p class="text-center fw-bold"><i>"Less is More."</i></p>
+                <p class="fs-5 mt-3">Minimalism helps create a cleaner and more sustainable future.</p>
+                <div class="mt-5 mb-0">
+                    <!-- link to donate/volunteer page -->
+                    <a href="pages/donate.html" class="px-3 py-3 join-btn">Join Us Today <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-sec">
+        <h2 class="text-center">Awareness Video</h2>
+        <div class="underline"></div>
+        <div class="container mt-3">
+            <div class="row">
+                <div class="col-lg-6">
+                    <!-- example video link -->
+                    <iframe width="100%" height="260" src="https://www.youtube.com/embed/4SBhPYhI-XA?si=mOF-1Vf3CvY-jFoZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="rounded-3 shadow border border-success"></iframe>
+                </div>
+                <div class="col-lg-6">
+                    <h4 class="text-start">Hear our perspective</h4>
+                    <p class="text-start video-text">Every individual matters in reducing waste and minimizing daily product use. Watch our video about minimalism and waste pollution to achieve a <a href="https://www.itu.int/en/mediacentre/backgrounders/Pages/smart-sustainable-cities.aspx">sustainable smart city</a> by 2040.</p>
+                    <div class="d-flex justify-content-center align-items-center yt-btn">
+                        <a href="https://www.youtube.com/@nextgems-tds" target="_blank"><i class="bi bi-youtube yt-icon me-2"></i>Visit our channel</a>
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- testionmonial -->
+    <section class="testimonial-sec">
+        <div class="container">
+            <h2 class="heading">Reviews from our community</h2>
+            <h3 class="heading mb-4 text-center underline"></h3>
+            <div class="row">
+                <!-- Testimonial 1 -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-out">
+                    <div class="p-4 border rounded h-100 testimonial-card d-flex flex-column justify-content-between shadow-sm">
+                        <p class="text-dark mb-3 heading">
+                            “This website made minimalism feel realistic instead of overwhelming. The tips on reducing waste pollution were simple, practical, and easy to follow. I’ve already started using reusable products and wasting less food at home.”
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-person-circle testimonial-icon"></i>
+                            <div>
+                                <h5 class="mb-0 heading">Hsu Yati</h5>
+                                <small class="text-muted heading">21 years old</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-out">
+                    <div class="p-4 border rounded h-100 testimonial-card d-flex flex-column justify-content-between shadow-sm">
+                        <p class="text-dark mb-3 heading">
+                            “I really enjoyed how engaging and well-organized the website was. The visuals and information helped me understand how overconsumption affects the environment. It inspired me to buy only what I truly need.”
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-person-circle testimonial-icon"></i>
+                            <div>
+                                <h5 class="mb-0 heading">Ye Htet</h5>
+                                <small class="text-muted heading">23 years old</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-out">
+                    <div class="p-4 border rounded h-100 testimonial-card d-flex flex-column justify-content-between shadow-sm">
+                        <p class="text-dark mb-3 heading">
+                            “The website was both informative and motivating. I liked the eco-friendly lifestyle ideas and the step-by-step suggestions for reducing plastic waste. It made me realize small changes make a huge difference.”
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-person-circle testimonial-icon"></i>
+                            <div>
+                                <h5 class="mb-0 heading">Amara Htun</h5>
+                                <small class="text-muted heading">18 years old</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ section -->
+    <section class="container py-5">
+        <div class="row">
+            <!-- FAQ Side -->
+            <div class="col-lg-4 mb-4">
+                <div class="d-flex align-items-center justify-content-center"><img src="media/clean-earth.png" alt="Clean-Earth" class="faq-img img-fluid"></div>
+            </div>
+            <!-- Working Accordion -->
+            <div class="col-lg-8">
+                <h2 class="faq-title">FAQ</h2>
+                <p class="faq-subtitle">Common questions about our minimalist lifestyle initiative </p>
+                <div class="accordion rounded-2 custom-faq" id="faqAccordion">
+                    <!-- Item 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What is the goal of NextGems?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Our goal is to design an engaging digital platform that raises awareness about minimizing unnecessary daily product consumption in most urban areas, especially in Yangon. We aim to promote a minimalist lifestyle that benefits both the individual and the environment by focusing only on what is truly essential.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                How does minimalism help our local community?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                By reducing the demand for unnecessary products, we can lower the environmental impact. A minimalist lifestyle encourages intentional living, helping residents save money and focus on higher-quality, essential items rather than accumulating excess.
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Is minimalism just about owning fewer things?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Not exactly. It’s about a lifestyle shift. It means choosing quality over quantity and understanding the environmental benefits of reduced demand, which helps keep our local community cleaner and more sustainable.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                What are some easy ways to reduce waste at home?
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <ul class="text-start">
+                                    You can:
+                                    <li>Use reusable bottles and bags</li>
+                                    <li>Recycle properly</li>
+                                    <li>Avoid food waste</li>
+                                    <li>Repair items instead of replacing them</li>
+                                    <li>Buy only what you need</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll to top button -->
+    <div class="button-wrapper">
+        <a href="#top" class="scroll-top">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </div>
+    
+    <!-- Footer section -->
+    <footer class="footer-green">
+        <div class="container">
+            <div class="row">
+                <!-- Brand -->
+                <div class="col-lg-4 mb-5">
+                    <div class="footer-logo mb-3">Next<br>Gems</div>
+                    <p class="fw-bold text-light mb-4">Inspiring Yangon residents to live a minimalist lifestyle for waste reduction and a smarter, more sustainable and healthy urban environment.</p>
+                    <div class="d-flex gap-2 socials">
+                        <a href="#" class="social-box"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-box"><i class="bi bi-telegram"></i></a>
+                        <a href="https://www.youtube.com/@nextgems-tds" target="_blank" rel="noopener noreferrer" class="social-box"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-2 mb-5 col-md-12">
+                    <span class="footer-header">Quick Links</span>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/pages/articles.html">Articles</a></li>
+                        <li><a href="/pages/issue.html">The Issue</a></li>
+                        <li><a href="/pages/benefits.html">Benefits of Minimalism</a></li>
+                        <li><a href="/pages/solutions.html">Solutions</a></li>
+                        <li><a href="/pages/digitalminimalism.html">Digital Minimalism</a></li>
+                        <li><a href="/pages/quiz.html">Quiz</a></li>
+                    </ul>
+                </div>
+
+                <!-- About -->
+                <div class="col-lg-2 mb-5 col-md-12">
+                    <span class="footer-header">About</span>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="/pages/aboutus.html">About us</a></li>
+                        <li><a href="/pages/privacypolicy.html">Privacy policy</a></li>
+                        <li><a href="/pages/references.pdf">References</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get in touch -->
+                <div class="col-lg-4 mb-5 col-md-12">
+                    <span class="footer-header">Get in Touch</span>
+                    <ul class="list-unstyled footer-nav fw-bold">
+                        <li><i class="bi bi-geo-alt-fill me-2 contact-icon"></i>530 Myittar Road, Ward 11, South Okallapa, Yangon, Myanmar</li>
+                        <li><i class="bi bi-telephone-fill me-2 contact-icon"></i>(+95) 123456789</li>
+                        <li><i class="bi bi-envelope-fill me-2 contact-icon"></i>julietin2003@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="row copyright-bar text-center d-flex justify-content-center">
+                <div class="col-md-6">© 2026 NextGems. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap CDN JS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- AOS CDN JS Link -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- AOS Start  -->
+    <script>AOS.init();</script>
+</body>
+</html>

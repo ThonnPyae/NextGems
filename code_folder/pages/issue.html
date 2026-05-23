@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Issue</title>
+    
+    <!-- Bootstrap CDN CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap CDN Icon Link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- external CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <!-- AOS CDN CSS Link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Link with google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Web Favicon -->
+    <link rel="icon" type="image/x-icon" href="/media/nextgem-logo.png">
+</head>
+<body class="issue-page">
+    <!-- Nav start -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/index.html"><img src="/media/nextgem-logo.png" alt="logo" width="45px" height="45px"></a>
+            <button 
+                class="navbar-toggler" type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#mainNavbar" 
+                aria-controls="mainNavbar" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="/index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Explore
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+                            <li><a class="dropdown-item active" href="issue.html">The Issue</a></li>
+                            <li><a class="dropdown-item" href="benefits.html">Benefits of Minimalism</a></li>
+                            <li><a class="dropdown-item" href="solutions.html">Solutions</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="articles.html">Articles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutus.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="donate.html">Donate</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <button class="btn btn-custom" type="button"><a href="#login_id" data-bs-toggle="modal" class="nav-link">Login</a></button>
+                    <button class="btn btn-custom" type="button"><a href="#register_id" data-bs-toggle="modal" class="nav-link">Sign Up</a></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav end -->
+
+    <!-- login modal -->
+    <div class="modal" id="login_id">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Login Form</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- add login form -->
+                    <form action="" class="bg-light p-3">
+                        <h2 class="header">Welcome Back</h2><hr>
+                        <h4 class="sub-header">Please enter your details</h4>
+                        
+                        <!-- form input group -->
+                        <div>
+                        <input class="form-control username" type="username" name="username" id="username" placeholder="Username">
+                        </div>
+                        <div class="my-2">
+                            <input class="form-control pw" type="password" name="password" id="psw" placeholder="Password">
+                        </div>
+                        <a href="" class="pw2">Forgot password?</a>
+                        <input type="radio" name="remember" id="rmb" class="form-check-input rmb ms-2">
+                        <label for="rmb" class="form-check-label">Remember Me</label>
+                        <div class="d-flex justify-content-end">
+                            <button type="submit" class="btn btn-success">Login</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <a href="#register_id" data-bs-toggle="modal">Go to register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- register modal -->
+    <div class="modal" id="register_id">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Register Form</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- add register form -->
+                     <form action="" class="bg-light p-3">
+                <h3 class="header">Enter your information</h3><hr>
+                <div class="row my-4 name">
+                    <div class="col-md-6 my-1">
+                        <input class="form-control" type="text" name="fname" id="fname" placeholder="First Name">
+                    </div>
+                    <div class="col-md-6">
+                        <input class="form-control" type="text" name="lname" id="lname" placeholder="Last Name">
+                    </div>
+                </div>
+                <!-- form input group -->
+                <div>
+                <input class="form-control email" type="email" name="email" id="email" placeholder="Email">
+                </div>
+                <div class="my-2">
+                    <input class="form-control pw" type="password" name="password" id="psw" placeholder="Password">
+                </div>
+                <!-- dropdown list -->
+                 <div class="row my-3 date">
+                    <label for="" class="form-label">Date of Birth:</label>
+                    <div class="col-md-4">
+                        <select name="day" id="day" class="form-select">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                            <option value="">9</option>
+                            <option value="">10</option>
+                            <option value="">11</option>
+                            <option value="">12</option>
+                            <option value="">13</option>
+                            <option value="">14</option>
+                            <option value="">15</option>
+                            <option value="">16</option>
+                            <option value="">17</option>
+                            <option value="">18</option>
+                            <option value="">19</option>
+                            <option value="">20</option>
+                            <option value="">21</option>
+                            <option value="">22</option>
+                            <option value="">23</option>
+                            <option value="">24</option>
+                            <option value="">25</option>
+                            <option value="">26</option>
+                            <option value="">27</option>
+                            <option value="">28</option>
+                            <option value="">29</option>
+                            <option value="">30</option>
+                            <option value="">31</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <select name="Month" id="Month" class="form-select">
+                            <option value="">Jan</option>
+                            <option value="">Feb</option>
+                            <option value="">Mar</option>
+                            <option value="">April</option>
+                            <option value="">May</option>
+                            <option value="">June</option>
+                            <option value="">July</option>
+                            <option value="">Aug</option>
+                            <option value="">Sep</option>
+                            <option value="">Oct</option>
+                            <option value="">Nov</option>
+                            <option value="">Dec</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <select name="year" id="year" class="form-select">
+                            <option value="2020">2020</option>
+                            <option value="2019">2019</option>
+                            <option value="2018">2018</option>
+                            <option value="2017">2017</option>
+                            <option value="2016">2016</option>
+                            <option value="2015">2015</option>
+                            <option value="2014">2014</option>
+                            <option value="2013">2013</option>
+                            <option value="2012">2012</option>
+                            <option value="2011">2011</option>
+                            <option value="2010">2010</option>
+                            <option value="2009">2009</option>
+                            <option value="2008">2008</option>
+                            <option value="2007">2007</option>
+                            <option value="2006">2006</option>
+                            <option value="2005">2005</option>
+                            <option value="2004">2004</option>
+                            <option value="2003">2003</option>
+                            <option value="2002">2002</option>
+                            <option value="2001">2001</option>
+                            <option value="2000">2000</option>
+                            <option value="1999">1999</option>
+                            <option value="1998">1998</option>
+                            <option value="1997">1997</option>
+                            <option value="1996">1996</option>
+                            <option value="1995">1995</option>
+                            <option value="1994">1994</option>
+                            <option value="1993">1993</option>
+                            <option value="1992">1992</option>
+                            <option value="1991">1991</option>
+                            <option value="1990">1990</option>
+                            <option value="1989">1989</option>
+                            <option value="1988">1988</option>
+                            <option value="1987">1987</option>
+                            <option value="1986">1986</option>
+                            <option value="1985">1985</option>
+                            <option value="1984">1984</option>
+                            <option value="1983">1983</option>
+                            <option value="1982">1982</option>
+                            <option value="1981">1981</option>
+                            <option value="1980">1980</option>
+                            <option value="1979">1979</option>
+                            <option value="1978">1978</option>
+                            <option value="1977">1977</option>
+                            <option value="1976">1976</option>
+                            <option value="1975">1975</option>
+                            <option value="1974">1974</option>
+                            <option value="1973">1973</option>
+                            <option value="1972">1972</option>
+                            <option value="1971">1971</option>
+                            <option value="1970">1970</option>
+                        </select>
+                    </div>
+                 </div>
+                 <!-- radio buttons -->
+                <div class="row">
+                    <label for="">Gender:</label>
+                    <div class="col-md-4 gender">
+                        <div class="form-check">
+                            <input type="radio" name="gender" id="male" class="form-check-input">
+                            <label for="male" class="form-check-label">Male</label>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-check">
+                        <input type="radio" name="gender" id="female" class="form-check-input">
+                            <label for="female" class="form-check-label">Female</label>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-check">
+                        <input type="radio" name="gender" id="other" class="form-check-input">
+                            <label for="other" class="form-check-label">Other</label>
+                        </div>
+                    </div>
+                </div>
+                <!-- form switch -->
+                <div class="form-check form-switch my-3 switch">
+                    <input type="checkbox" name="copyright" id="switch" class="form-check-input">
+                    <label for="" class="form-check-label">I agree to the privacy policy.</label>
+                </div>
+                <!-- text area -->
+                 <div class="text">
+                    <label for="des" class="form-labal">Tell us about yourself, your passion or your job.</label>
+                    <textarea name="description" id="des" class="form-control" rows="5"></textarea>
+                 </div>
+                 <div class="button my-3">
+                    <button type="submit" class="btn btn-success">Sign Up</button>
+                 </div>
+                 
+            </form> 
+                </div>
+                <div class="modal-footer">
+                    <a href="#login_id" data-bs-toggle="modal">Go to Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header section -->
+    <section class="issue-header">
+        <h2 class="text-center issue-title">THE ISSUE</h2>
+        <div class="underline"></div>
+        <p class="text-center fw-bold mt-3 issue">Addressing the issue, causes, and consequences of waste pollution and unsustainable consumption.</p>
+    </section>
+
+    <!-- Issue explanation section-->
+    <section class="issue-explain">
+        <div class="container">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-3">WHAT'S HAPPENING</h2>
+                    <div class="text-content">
+                        <p>Globally, humanity has generated massive amounts of waste and polluted the planet in pursuit of comfort and convenience. Driven by unsustainable consumption, global trends and industrial practices, millions of tonnes of waste ends up in landfill every year. Some predict that by 2050, there will be more plastic in the oceans than fish by weight. Waste pollution has become a major issue in the past decade, threatening ecosystems and biodiversity.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 ">
+                    <img src="/media/waste-land.jpg" alt="Waste" class="img-fluid issue-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Addressing the issues in Yangon -->    
+    <section class="ygn-issues">
+        <h2 class="text-center">The Issues in Yangon</h2>
+        <div class="underline"></div>
+        <p class="text-center mt-3 p-2">
+            According to UN Habitat Myanmar, Yangon generates around <strong>2,500 tons of solid waste</strong> daily, with most waste ending up in landfills. This improper waste management leads to air pollution, water contamination, and diseases.
+        </p>
+        <div class="container py-4">
+            <div class="row g-4">
+                <!-- Issue 1 -->
+                <div class="col-md-6 col-lg-4" data-aos="slide-up" data-aos-duration="2000">
+                    <div class="issue-card h-100 text-center p-4">
+                        <h2>Landfills and piles of waste</h2>
+                        <p>
+                            In Yangon, growing landfills and poor waste
+                            management are increasing pollution and harming
+                            the environment.
+                        </p>
+                        <img src="/media/un-myanmar-waste.jpg" class="img-fluid rounded-pill issue_img">
+                    </div>
+                </div>
+                <!-- Issue 2 -->
+                <div class="col-md-6 col-lg-4" data-aos="slide-up" data-aos-duration="2000">
+                    <div class="issue-card h-100 text-center p-4">
+                        <h2>Poor waste management</h2>
+                        <p>
+                            Due to the lack of knowledge and poor waste
+                            management systems, Yangon still needs
+                            improvement in populated areas.
+                        </p>
+                        <img src="/media/ygn-waste.jpg" class="img-fluid rounded-pill issue_img">
+                    </div>
+                </div>
+                <!-- Issue 3 -->
+                <div class="col-md-6 col-lg-4" data-aos="slide-up" data-aos-duration="2000">
+                    <div class="issue-card h-100 text-center p-4">
+                        <h2>Air and soil pollution</h2>
+                        <p>
+                            Heavy traffic and toxic chemicals from factories are
+                            worsening air pollution and damaging the soil in Yangon.
+                        </p>
+                        <img src="/media/yangontraffic_0.jpg" class="img-fluid rounded-pill issue_img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Part of the solution -->
+    <section class="solution-sec py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6 text-center mb-4 mb-md-0">
+                    <div class="d-flex justify-content-center align-items-center">
+                        <img src="/media/recycle.jpg" alt="Recycle-Globe" class="recycle-img img-fluid">
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 text-center text-md-start">
+                    <h2 class="fw-bold mb-3">Want to be a part of the solution?</h2>
+                    <div class="underline2 text-md-center"></div>
+                    <p class="my-3">Every individual's involvement matters in solving these issues and reducing waste pollution.</p>
+                    <a href="donate.html"><button type="button" class="start-btn">Start Now</button></a>
+               </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of waste -->
+    <section class="waste-types">
+        <h2 class="text-center">Types of Waste</h2>
+        <div class="underline"></div>
+        <p class="text-center mt-3">
+            These are the most common types of waste by their percentage worldwide.
+        </p>
+        <div class="container">
+            <div class="row g-4">
+                <!-- ORGANIC -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#organicModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            44%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            Organic / Food Waste
+                        </h4>
+                    </div>
+                </div>
+                <!-- PAPER -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#paperModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            17%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            Paper and Cardboard
+                        </h4>
+                    </div>
+                </div>
+                <!-- PLASTIC -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#plasticModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            12%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            Plastic Waste
+                        </h4>
+                    </div>
+                </div>
+                <!-- GLASS -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#glassModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            5%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            Glass Waste
+                        </h4>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mt-3">
+                <!-- METAL -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#metalModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            4-5%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            Metal Waste
+                        </h4>
+                    </div>
+                </div>
+
+                <!-- TEXTILE -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#textileModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            2-4%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            Textile Waste
+                        </h4>
+                    </div>
+                </div>
+
+                <!-- E-WASTE -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#ewasteModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            2-3%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            E-waste (electronics)
+                        </h4>
+                    </div>
+                </div>
+
+                <!-- HAZARDOUS -->
+                <div class="col-lg-3">
+                    <div class="types shadow h-100 w-100 rounded-3 p-4 text-center" data-bs-toggle="modal" data-bs-target="#hazardousModal">
+                        <div class="d-flex align-items-center justify-content-center percentage">
+                            1-2%
+                        </div>
+                        <h4 class="text-center mt-3">
+                            Hazardous Waste
+                        </h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORGANIC MODAL -->
+    <div class="modal fade" id="organicModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Organic / Food Waste
+                    </h5>
+
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Includes leftover food, vegetables, fruit peels, and garden waste.
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- PAPER MODAL -->
+    <div class="modal fade" id="paperModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Paper and Cardboard
+                    </h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Includes newspapers, books, packaging, and cardboard boxes.
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- PLASTIC MODAL -->
+    <div class="modal fade" id="plasticModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Plastic Waste
+                    </h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Includes plastic bags, bottles, containers, and packaging materials.
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- GLASS MODAL -->
+    <div class="modal fade" id="glassModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Glass Waste
+                    </h5>
+
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Includes bottles, jars, mirrors, and broken glass items.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- METAL MODAL -->
+    <div class="modal fade" id="metalModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Metal Waste
+                    </h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Includes aluminum cans, steel products, and scrap metals.
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- TEXTILE MODAL -->
+    <div class="modal fade" id="textileModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Textile Waste
+                    </h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Includes old clothes, fabric scraps, and worn-out shoes.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- E-WASTE MODAL -->
+    <div class="modal fade" id="ewasteModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        E-waste (Electronics)
+                    </h5>
+
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Includes phones, computers, batteries, televisions, and cables.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HAZARDOUS MODAL -->
+    <div class="modal fade" id="hazardousModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Hazardous Waste
+                    </h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Includes chemicals, medical waste, paint, and toxic materials.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Causes section -->
+    <section class="causes-sec py-5">
+        <h2 class="text-center">Causes</h2>
+        <div class="underline"></div>
+        <p class="text-center mt-3">
+            These are the major contributors of waste pollution and e-waste.
+        </p>
+        <div class="container mt-5" data-aos="slide-up">
+            <div class="row causes_container">
+                <div class="col-lg-5 col-10">
+                    <div class="row cause">
+                        <div class="col-lg-5 col-md-5 p-0">
+                            <img src="/media/consumerism.png" alt="Consumerism">
+                        </div>
+                        <div class="col-lg-7 col-md-7">
+                        <h4 class="mt-3 title">Overconsumption</h4>
+                            <p class="text">People buy more products than they need, leading to excessive waste generation.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-10">
+                    <div class="row cause">
+                        <div class="col-lg-5 col-md-5 p-0">
+                            <img src="/media/improper-waste.jpeg" alt="">
+                        </div>
+                        <div class="col-lg-7 col-md-7">
+                        <h4 class="mt-3 title">Waste Disposal</h4>
+                            <p class="text">Poor waste management causes trash to be dumped instead of being properly processed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row causes_container">
+                <div class="col-lg-5 col-10">
+                    <div class="row cause">
+                        <div class="col-lg-5 col-md-5 p-0">
+                            <img src="/media/recycle-program.avif" alt="Consumerism">
+                        </div>
+                        <div class="col-lg-7 col-md-7">
+                        <h4 class="mt-3 title">Zero Recycling</h4>
+                            <p class="text">Without proper recycling systems, many materials that could be reused end up in landfills.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-10">
+                    <div class="row cause">
+                        <div class="col-lg-5 col-md-5 p-0">
+                            <img src="/media/digital-clutter.avif" alt="">
+                        </div>
+                        <div class="col-lg-7 col-md-7">
+                        <h4 class="mt-3 title">Digital Clutter</h4>
+                            <p class="text">Storing unnecessary files, emails, and data increases digital waste and consumes extra energy in data centers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- link to one of the articles -->
+    <div class="also-read">
+        <div class="d-flex justify-content-center align-items-center p-4">
+            <div class="d-flex info-icon me-3"><i class="bi bi-info-circle"></i></div>
+            <div class="mt-3"><p>Also Read: <a href="article1.html">Overconsumption: The Neglected Issue of Humanity</a></p></div>
+        </div>
+    </div>
+
+    <!-- Consequences -->
+
+    <!-- IMPACT SECTION -->
+    <section class="impact-section">
+
+        <div class="section-title">
+
+            <h2>
+                How Digital Overconsumption Affects Yangon
+            </h2>
+
+            <p>
+                As Yangon’s population and internet usage continue to grow,
+                excessive technology use may increase energy demand,
+                electronic waste, and environmental pollution in the future.
+            </p>
+
+        </div>
+
+        <div class="container-fluid">
+
+            <div class="row g-4">
+
+                <!-- CARD -->
+
+                <div class="col-lg-4">
+
+                    <div class="impact-card">
+
+                        <img src="/media/energy.jpg">
+
+                        <h3>High Energy Usage</h3>
+
+                        <p>
+                            Streaming, gaming, and cloud storage increase
+                            electricity demand in Yangon, where power
+                            shortages still affect many communities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+
+                <div class="col-lg-4">
+
+                    <div class="impact-card">
+
+                        <img src="/media/ewaste.jpg">
+
+                        <h3>Electronic Waste</h3>
+
+                        <p>
+                            Constantly upgrading phones, laptops, and
+                            digital devices creates growing electronic
+                            waste across Myanmar every year.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+
+                <div class="col-lg-4">
+
+                    <div class="impact-card">
+
+                        <img src="/media/digital carbon footprint.avif">
+
+                        <h3>Digital Carbon Footprint</h3>
+
+                        <p>
+                            Data centers powering social media, AI tools,
+                            and online services consume massive amounts
+                            of electricity every day.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section bg-light">
+ 
+        <h2  class="issue-cta">
+            Today's Habits Shape Yangon’s Future
+        </h2>
+ 
+        <p class="mb-3">
+            Without sustainable digital habits and minimalism,
+            Yangon may face greater pollution, higher energy
+            demand, and more electronic waste in the future.
+        </p>
+ 
+        <a href="#" class="start-btn explore-solution">
+            Explore Solutions
+        </a>
+ 
+    </section>
+
+    <!-- EXTRA CONSEQUENCES SECTION -->
+    <div class="container mt-5" data-aos="fade-right">
+        <div class="row align-items-center">
+            <div class="col-lg-6 pe-5 mb-3">
+                <h1 class="fw-bold text-success">Everyday Digital Habits Create Bigger Problems</h1>
+                <p>Yangon’s growing population means more devices, more electricity usage, and more digital waste if sustainable habits are ignored.</p>
+                <div class="d-flex justify-content-center align-items-center">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.zPIkRx4_4eq9OvkQbtJTFQHaE7?r=0&w=800&h=533&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Digital habits" class="extra-consequences img-fluid rounded-3 shadow">
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="box d-flex justify-content-center align-items-center bg-light mb-3">
+                            📱
+                        </div>
+                        <h3>Frequent Upgrades</h3>
+                        <p>Many people replace smartphones every 2–3 years, increasing electronic waste and resource extraction.</p>
+                     
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="box d-flex justify-content-center align-items-center  bg-light mb-3">
+                            ⚡
+                        </div>
+                        <h3>Cloud Storage</h3>
+                        <p>Millions of unnecessary online files and videos require massive data centers that consume energy continuously.</p>
+                       
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="box d-flex justify-content-center align-items-center bg-light mb-3">
+                             🔋
+                        </div>
+                        <h3>Rising Energy Demand</h3>
+                        <p>As Yangon’s population grows, increasing digital usage may place greater pressure on electricity systems and urban infrastructure.</p>
+                       
+                       
+                    </div>
+                      <div class="col-md-6 mb-3">
+                        <div class="box d-flex justify-content-center align-items-center bg-light mb-3">
+                            🌍
+                        </div>
+                        <h3>Future Pollution Risks</h3>
+                        <p>Without digital minimalism, future generations may experience worsening pollution, electronic waste, and environmental challenges.</p>
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- QUOTE SECTION -->
+    <section class="slogan-sec" data-aos="fade-right" data-aos-duration="2000">
+ 
+        <div class="container">
+   
+            <div class="text-center">
+   
+                <h2 class="text-center fw-bold">
+                    “The more we consume digitally,
+                    the more energy the future will require.”
+                </h2>
+   
+                <p class="fs-5 mt-3">
+                    As technology usage increases in Yangon, sustainable
+                    digital habits will become more important for the
+                    city’s future environment and quality of life.
+                </p>
+   
+            </div>
+   
+        </div>
+ 
+    </section>
+ 
+    <!-- YANGON SECTION -->
+    <section class="yangon-section">
+ 
+        <div class="container-fluid">
+    
+            <div class="row align-items-center g-5">
+    
+                <!-- IMAGE -->
+    
+                <div class="col-lg-6">
+    
+                    <div class="yangon-image">
+    
+                        <img src="/media/yangoncity.jpg">
+    
+                    </div>
+    
+                </div>
+    
+                <!-- TEXT -->
+    
+                <div class="col-lg-6">
+    
+                    <div class="yangon-content">
+    
+                        <span class="mini-heading">
+                            YANGON'S FUTURE
+                        </span>
+    
+                        <h2>
+                            Why This Matters
+                        </h2>
+
+                        <p>
+                            Yangon’s urban population continues to grow rapidly.
+                            As more people rely on digital technology every day,
+                            energy demand and electronic waste are expected
+                            to increase significantly in the future.
+                        </p>
+    
+                        <p>
+                            Without sustainable digital habits, Yangon could
+                            face more pollution, overloaded waste systems,
+                            and greater environmental pressure as the city grows.
+                        </p>
+    
+                        <a href="solutions.html" class="learn-btn">
+                            Learn Sustainable Habits
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+            </div>
+    
+        </div>
+        <br>
+        <!-- Scroll to top button -->
+        <div class="button-wrapper">
+            <a href="#top" class="scroll-top">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    
+    <!-- Footer section -->
+    <footer class="footer-green">
+        <div class="container">
+            <div class="row gy-4">
+                <!-- Brand -->
+                <div class="col-lg-4 mb-5">
+                    <div class="footer-logo mb-3">Next<br>Gems</div>
+                    <p class="fw-bold text-light mb-4">Inspiring Yangon residents to live a minimalist lifestyle for waste reduction and a smarter, more sustainable and healthy urban environment.</p>
+                    <div class="d-flex gap-2 socials">
+                        <a href="#" class="social-box"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-box"><i class="bi bi-telegram"></i></a>
+                        <a href="https://www.youtube.com/@nextgems-tds" target="_blank" rel="noopener noreferrer" class="social-box"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-2 mb-5 col-md-12">
+                    <span class="footer-header">Quick Links</span>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="issue.html">The Issue</a></li>
+                        <li><a href="benefits.html">Benefits of Minimalism</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="digital_minimalism.html">Digital Minimalism</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                    </ul>
+                </div>
+
+                <!-- About -->
+                <div class="col-lg-2 mb-5 col-md-12">
+                    <span class="footer-header">About</span>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="aboutus.html">About us</a></li>
+                        <li><a href="privacypolicy.html">Privacy policy</a></li>
+                        <li><a href="references.pdf">References</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get in touch -->
+                <div class="col-lg-4 mb-5 col-md-12">
+                    <span class="footer-header">Get in Touch</span>
+                    <ul class="list-unstyled footer-nav fw-bold">
+                        <li><i class="bi bi-geo-alt-fill me-2 contact-icon"></i>530 Myittar Road, Ward 11, South Okallapa, Yangon, Myanmar</li>
+                        <li><i class="bi bi-telephone-fill me-2 contact-icon"></i>(+95) 123456789</li>
+                        <li><i class="bi bi-envelope-fill me-2 contact-icon"></i>contact@nextgems.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="row copyright-bar text-center d-flex justify-content-center">
+                <div class="col-md-6">© 2026 NextGems. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap CDN JS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- AOS CDN JS Link -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- AOS Start  -->
+    <script>AOS.init();</script>
+</body>
